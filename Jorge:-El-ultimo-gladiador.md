@@ -10,15 +10,13 @@ De esta manera, el proyecto combina las mecánicas y el estilo de juego caracter
 
 ## Organización
 
-Para desarrollar nuestro videojuego, dividiremos el proyecto en tres etapas principales: diseño de mapas, diseño de personajes y programación del juego. De esta manera podremos avanzar de forma organizada y asegurarnos de que todos los aspectos del proyecto reciban la atención necesaria.
+Para desarrollar nuestro videojuego, nos organizaremos utilizando GitHub, lo que nos permitirá trabajar de manera colaborativa y mantener todos los archivos y avances del proyecto ordenados y actualizados. Cada integrante tendrá distintas tareas asignadas y podrá trabajar en diferentes partes del videojuego.
 
-Durante la primera etapa nos enfocaremos en la creación de los mapas y escenarios. El trabajo se dividirá entre los integrantes del equipo, de modo que cada uno diseñe diferentes mapas o secciones del juego. Una vez finalizados, los iremos integrando al proyecto para verificar que mantengan una estética y una jugabilidad coherentes.
+El trabajo se dividirá entre los integrantes del equipo, encargándonos de aspectos como el diseño de mapas y escenarios, el diseño de personajes, enemigos, jefes y armas, y la programación de las distintas mecánicas del juego. Cada miembro podrá desarrollar sus tareas de forma independiente y luego compartir sus avances con el resto del equipo mediante GitHub.
 
-En la segunda etapa realizaremos el diseño de los personajes, enemigos, jefes y armas. Al igual que en la etapa anterior, las tareas se repartirán entre los integrantes para agilizar el proceso. Cada miembro podrá desarrollar distintos personajes o conjuntos de enemigos siguiendo la temática de gladiadores definida para el proyecto.
+Utilizaremos GitHub para almacenar y organizar el código y los archivos del proyecto, además de llevar un registro de los cambios realizados. Esto nos permitirá integrar el trabajo de cada integrante de manera más sencilla y evitar la pérdida de avances.
 
-Finalmente, en la tercera etapa nos dedicaremos a la programación del videojuego. En esta fase implementaremos las mecánicas de movimiento, combate, comportamiento de enemigos, sistemas de jefes, interfaz y demás funcionalidades necesarias. El trabajo también se distribuirá entre los integrantes, asignando distintas funciones o sistemas a cada uno para luego integrarlos en una única versión del juego.
-
-Durante todo el desarrollo compartiremos los avances mediante Google Drive, permitiendo que cada integrante acceda a los archivos actualizados y que el proyecto se construya de manera colaborativa. Esta metodología nos permitirá trabajar en paralelo, aprovechar mejor el tiempo y mantener una participación equilibrada de todos los miembros del equipo.
+De esta manera, podremos trabajar en paralelo, mantener una buena organización y facilitar la colaboración entre todos los miembros del equipo durante el desarrollo del videojuego.
 
 ## 1. Introducción
 
